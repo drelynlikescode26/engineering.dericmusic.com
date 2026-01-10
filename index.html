@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deric Music — Mixing & Mastering</title>
+  <meta name="description" content="Modern, dark, minimal portfolio for Deric Music — mixing & mastering. Listen to samples and start a project." />
+  <link rel="canonical" href="https://engineering.dericmusic.com/" />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:title" content="Deric Music — Mixing & Mastering" />
+  <meta property="og:description" content="Listen to A/B samples and start a project. Melodic, R&B, Hip-Hop." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://engineering.dericmusic.com/" />
+  <meta property="og:image" content="https://engineering.dericmusic.com/assets/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/css/style.css" as="style" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script>window.CONTACT_EMAIL = 'dericmusic@placeholder.com';</script>
+  <script defer src="/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">Deric Music</a>
+      <div class="nav-links">
+        <a href="#listen">Listen</a>
+        <a href="#process">Process</a>
+        <a class="cta" href="#contact">Start a Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Deric Music — Mixing & Mastering</h1>
+      <p class="sub">Melodic · R&B · Hip-Hop. Crisp translation, modern loudness, vibe intact.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#listen">Listen to Work</a>
+        <a class="btn" href="#contact">Start a Project</a>
+      </div>
+    </section>
+
+    <!-- Samples -->
+    <section id="listen" class="section" aria-labelledby="samples-title">
+      <div class="section-head">
+        <h2 id="samples-title">Samples</h2>
+        <div class="chips" role="tablist" aria-label="Filter by genre">
+          <button class="chip active" data-genre="all" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-genre="Melodic" role="tab" aria-selected="false">Melodic</button>
+          <button class="chip" data-genre="R&B" role="tab" aria-selected="false">R&B</button>
+          <button class="chip" data-genre="Hip-Hop" role="tab" aria-selected="false">Hip-Hop</button>
+        </div>
+      </div>
+      <div id="samplesGrid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <!-- What I Do -->
+    <section class="section" aria-labelledby="what-title">
+      <div class="section-head">
+        <h2 id="what-title">What I Do</h2>
+      </div>
+      <div class="grid three">
+        <article class="card"><div class="content"><h3>Vocal clarity</h3><p>Presence and definition without harshness.</p></div></article>
+        <article class="card"><div class="content"><h3>Low‑end translation</h3><p>Solid bass across studio, car, and headphones.</p></div></article>
+        <article class="card"><div class="content"><h3>Modern loudness</h3><p>Competitive level without killing the vibe.</p></div></article>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section" aria-labelledby="process-title">
+      <div class="section-head">
+        <h2 id="process-title">Process</h2>
+      </div>
+      <div class="grid four">
+        <article class="card"><div class="content"><h3>1) Send refs + stems</h3><p>Share influences and zipped session/audio.</p></div></article>
+        <article class="card"><div class="content"><h3>2) First pass</h3><p>Initial mix/master with clear notes.</p></div></article>
+        <article class="card"><div class="content"><h3>3) Revisions</h3><p>Iterate on feedback, align on final.</p></div></article>
+        <article class="card"><div class="content"><h3>4) Delivery</h3><p>Finals + alternates in requested formats.</p></div></article>
+      </div>
+    </section>
+
+    <!-- Start a Project -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section-head">
+        <h2 id="contact-title">Start a Project</h2>
+      </div>
+      <div class="grid one">
+        <article class="card">
+          <div class="content">
+            <form id="intakeForm" aria-describedby="contact-help">
+              <p id="contact-help" class="muted">No backend needed. Use the email link or copy the template.</p>
+              <div class="form-grid">
+                <div>
+                  <label for="name">Name</label>
+                  <input id="name" name="name" required />
+                </div>
+                <div>
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required />
+                </div>
+                <div>
+                  <label for="service">Service</label>
+                  <select id="service" name="service" required>
+                    <option>Mix</option>
+                    <option>Master</option>
+                    <option>Both</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="genre">Genre</label>
+                  <select id="genre" name="genre">
+                    <option>Melodic</option>
+                    <option>R&B</option>
+                    <option>Hip-Hop</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="deadline">Deadline</label>
+                  <input id="deadline" name="deadline" type="date" />
+                </div>
+                <div>
+                  <label for="link">Link to rough/stems</label>
+                  <input id="link" name="link" type="url" placeholder="https://..." />
+                </div>
+                <div class="full">
+                  <label for="notes">Notes</label>
+                  <textarea id="notes" name="notes" rows="5"></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <a id="mailtoLink" class="btn primary" href="mailto:dericmusic@placeholder.com">Email Me</a>
+                <button id="copyTemplate" type="button" class="btn">Copy Template</button>
+                <small class="muted">Direct email: <a id="directEmail" href="mailto:dericmusic@placeholder.com">dericmusic@placeholder.com</a></small>
+              </div>
+            </form>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">Deric Music</div>
+        <p>Mixing & mastering — Melodic, R&B, Hip-Hop.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a id="footerEmail" href="mailto:dericmusic@placeholder.com">dericmusic@placeholder.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Socials</h3>
+        <ul>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <small>© <span id="year"></span> Deric Music. All rights reserved.</small>
+  </footer>
+</body>
+</html>

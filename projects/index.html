@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work — Engineering Portfolio</title>
+  <meta name="description" content="Browse engineering projects with filters and search." />
+  <link rel="canonical" href="https://engineering.dericmusic.com/projects/" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="stylesheet" href="/src/styles.css" />
+  <script defer src="/src/projects.js"></script>
+  <script defer src="/src/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="/">engineering.dericmusic</a>
+      <div class="nav-links">
+        <a href="/projects/">Work</a>
+        <a href="/about/">About</a>
+        <a href="/services/">Services</a>
+        <a href="/notes/">Notes</a>
+        <a class="cta" href="/contact/">Contact</a>
+        <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-head"><h2>Work</h2></section>
+    <div class="filters">
+      <input id="search" class="search" type="search" placeholder="Search projects…" aria-label="Search projects" />
+      <div id="filters" class="chips"></div>
+    </div>
+    <div id="projects-grid" class="grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Deric. All rights reserved.</small>
+  </footer>
+</body>
+</html>

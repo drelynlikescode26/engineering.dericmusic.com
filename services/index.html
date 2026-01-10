@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — Engineering Portfolio</title>
+  <meta name="description" content="Services: engineering consulting, prototyping, performance audits, and plugin development." />
+  <link rel="canonical" href="https://engineering.dericmusic.com/services/" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="stylesheet" href="/src/styles.css" />
+  <script defer src="/src/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="/">engineering.dericmusic</a>
+      <div class="nav-links">
+        <a href="/projects/">Work</a>
+        <a href="/about/">About</a>
+        <a href="/services/">Services</a>
+        <a href="/notes/">Notes</a>
+        <a class="cta" href="/contact/">Contact</a>
+        <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Services</h1>
+      <p>Partner on engineering projects from prototype to production. Scoped engagements with clear deliverables.</p>
+    </section>
+    <section class="grid" style="grid-template-columns: 1fr 1fr 1fr;">
+      <article class="card"><div class="content"><h2>Audio Engineering</h2><p>DSP pipelines, plugins, and performance tuning.</p></div></article>
+      <article class="card"><div class="content"><h2>Web Performance</h2><p>Lighthouse audits, Astro/SvelteKit builds, and UX polish.</p></div></article>
+      <article class="card"><div class="content"><h2>Prototyping</h2><p>Rapid prototypes to validate concepts and user flow.</p></div></article>
+      <article class="card"><div class="content"><h2>Consulting</h2><p>Architecture reviews, CI/CD pipelines, and developer experience.</p></div></article>
+      <article class="card"><div class="content"><h2>Documentation</h2><p>Clear docs and guides enabling teams to move fast.</p></div></article>
+      <article class="card"><div class="content"><h2>Training</h2><p>Workshops on performance, accessibility, and modern tooling.</p></div></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Deric. All rights reserved.</small>
+  </footer>
+</body>
+</html>

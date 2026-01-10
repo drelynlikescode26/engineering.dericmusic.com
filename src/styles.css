@@ -1,0 +1,96 @@
+/* Design tokens */
+:root {
+  --bg: #0b0c10;
+  --text: #eaf0f6;
+  --muted: #b7c0cc;
+  --accent: #66fcf1;
+  --accent-2: #45a29e;
+  --card: #12151b;
+  --border: #1f232b;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+  --radius: 14px;
+}
+
+:root[data-theme="light"] {
+  --bg: #f7f8fb;
+  --text: #111317;
+  --muted: #515a63;
+  --accent: #0ea5e9;
+  --accent-2: #0369a1;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* Base */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font: 400 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: radial-gradient(1200px 700px at 20% -10%, rgba(102,252,241,0.08), transparent 60%), var(--bg);
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Header */
+.site-header { position: sticky; top: 0; backdrop-filter: blur(10px); background: color-mix(in oklab, var(--bg) 92%, transparent); border-bottom: 1px solid var(--border); z-index: 50; }
+.nav { display: flex; align-items: center; justify-content: space-between; max-width: 1100px; margin: 0 auto; padding: 14px 20px; }
+.nav .brand { font-weight: 700; letter-spacing: .3px; color: var(--text); }
+.nav .nav-links { display: flex; gap: 16px; align-items: center; }
+.nav .cta { background: var(--accent); color: #0b0c10; padding: 8px 12px; border-radius: 999px; font-weight: 600; }
+#themeToggle { background: var(--card); border: 1px solid var(--border); color: var(--text); padding: 6px 10px; border-radius: 10px; }
+
+/* Hero */
+.hero { max-width: 1100px; margin: 48px auto; padding: 0 20px; }
+.hero h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.1; margin: 0 0 16px; letter-spacing: -.5px; }
+.hero .accent { color: var(--accent); }
+.hero p { color: var(--muted); max-width: 720px; }
+.hero-actions { display: flex; gap: 12px; margin-top: 18px; }
+.btn { display: inline-block; padding: 10px 16px; border: 1px solid var(--border); border-radius: 10px; color: var(--text); background: var(--card); }
+.btn.primary { background: linear-gradient(180deg, var(--accent), var(--accent-2)); color: white; border: none; }
+
+/* Sections */
+.section-head { max-width: 1100px; margin: 40px auto 16px; padding: 0 20px; display: flex; align-items: baseline; justify-content: space-between; }
+.section-head h2 { margin: 0; font-size: 22px; letter-spacing: .2px; }
+.section-head .link { color: var(--muted); }
+
+/* Grid */
+.grid { max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+
+.card { position: relative; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transform: translateY(0); transition: transform .25s ease, box-shadow .25s ease; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+.card .media { aspect-ratio: 16 / 9; background: #0f1217; overflow: hidden; }
+.card .content { padding: 14px; }
+.card .title { font-weight: 600; }
+.card .meta { color: var(--muted); font-size: 14px; }
+.card .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.tag { display: inline-flex; align-items: center; border: 1px solid var(--border); color: var(--muted); padding: 4px 8px; border-radius: 999px; font-size: 12px; }
+
+/* Testimonials */
+.testimonials .quotes { max-width: 1100px; margin: 0 auto; padding: 0 20px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 860px) { .testimonials .quotes { grid-template-columns: 1fr; } }
+blockquote { background: var(--card); border: 1px solid var(--border); padding: 18px; border-radius: 12px; box-shadow: var(--shadow); }
+blockquote cite { display: block; color: var(--muted); margin-top: 8px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); margin-top: 40px; }
+.footer-grid { max-width: 1100px; margin: 0 auto; padding: 30px 20px; display: grid; grid-template-columns: 1.2fr .8fr .8fr; gap: 20px; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr; } }
+.site-footer small { display: block; text-align: center; color: var(--muted); padding: 10px 0 24px; }
+
+/* Filters/search */
+.filters { max-width: 1100px; margin: 0 auto; padding: 0 20px 16px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+input.search { flex: 1; min-width: 200px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+.chip { padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; }
+.chip.active { background: color-mix(in oklab, var(--accent) 30%, var(--card)); border-color: var(--accent-2); }
+
+/* Utilities */
+.hide { display: none !important; }
+.fade-in { opacity: 0; transform: translateY(10px); animation: fadeIn .6s ease forwards; }
+@keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }

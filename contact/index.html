@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Engineering Portfolio</title>
+  <meta name="description" content="Get in touch to discuss your project." />
+  <link rel="canonical" href="https://engineering.dericmusic.com/contact/" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="stylesheet" href="/src/styles.css" />
+  <script defer src="/src/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="/">engineering.dericmusic</a>
+      <div class="nav-links">
+        <a href="/projects/">Work</a>
+        <a href="/about/">About</a>
+        <a href="/services/">Services</a>
+        <a href="/notes/">Notes</a>
+        <a class="cta" href="/contact/">Contact</a>
+        <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Contact</h1>
+      <p>Tell me about your project or idea. I’ll respond within 1–2 business days.</p>
+    </section>
+
+    <section class="grid" style="grid-template-columns: 1fr; max-width: 780px;">
+      <article class="card">
+        <div class="content">
+          <form action="https://formspree.io/f/your_form_id" method="POST">
+            <input type="text" name="_gotcha" class="hide" aria-hidden="true" />
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" required class="search" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" required class="search" />
+              </div>
+            </div>
+            <div style="margin-top:12px;">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required class="search"></textarea>
+            </div>
+            <div style="margin-top:12px; display:flex; gap:10px; align-items:center;">
+              <button class="btn primary" type="submit">Send</button>
+              <small class="muted">or email: <a href="mailto:hello@engineering.dericmusic.com">hello@engineering.dericmusic.com</a></small>
+            </div>
+          </form>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Deric. All rights reserved.</small>
+  </footer>
+</body>
+</html>
